@@ -1,0 +1,5 @@
+{
+  "DK": { "number": "112", "label": "Alarmcentral" },
+  "DE": { "number": "112", "label": "Notruf" },
+  "FR": { "number": "112", "label": "Urgences" }
+}
